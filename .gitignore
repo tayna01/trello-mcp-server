@@ -4,6 +4,12 @@ node_modules/
 # Credenciais (nunca versionar)
 .env
 .env.*
+*.pem
+*.key
+credentials*.json
+
+# Modelo de variáveis de ambiente, sem valores reais (deve ser versionado)
+!.env.example
 
 # Logs e saídas temporárias
 *.log
