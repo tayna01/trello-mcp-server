@@ -1,4 +1,4 @@
-# Trello MCP (somente leitura)
+# Trello MCP
 
 Servidor [MCP](https://modelcontextprotocol.io) local, em Node.js, que permite ao Claude Code
 consultar cards do Trello por meio da API REST oficial. Depois de registrado no escopo de
