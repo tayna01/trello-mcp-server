@@ -1,0 +1,17 @@
+# Dependências
+node_modules/
+
+# Credenciais (nunca versionar)
+.env
+.env.*
+
+# Logs e saídas temporárias
+*.log
+npm-debug.log*
+coverage/
+
+# Sistema operacional / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

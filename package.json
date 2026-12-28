@@ -1,0 +1,27 @@
+{
+  "name": "trello-mcp-readonly",
+  "version": "1.0.0",
+  "description": "Servidor MCP somente leitura para consultar cards do Trello via API oficial (STDIO).",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "trello-mcp": "src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "test:connection": "node scripts/test-connection.js",
+    "test:tools": "node scripts/test-tools.js",
+    "test:mcp": "node scripts/test-mcp-protocol.js",
+    "test": "node scripts/test-connection.js && node scripts/test-tools.js && node scripts/test-mcp-protocol.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "UNLICENSED",
+  "private": true,
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "dotenv": "^18.0.10",
+    "zod": "^4.6.7"
+  }
+}
